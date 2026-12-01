@@ -1,17 +1,21 @@
 # KeYZ Client
 
-A Fabric client mod for Minecraft **1.21.11**, with combat, crystal PvP, movement, render (ESP) and HUD modules.
+A client mod for Minecraft **1.21.11** (Fabric, Forge and NeoForge), with combat, crystal PvP, base finding, DonutSMP, movement, render (ESP) and HUD modules, plus global chat across clients.
+
+Releases also include two small mods that work on their own or next to any client:
+
+- **BseFndr**: just the base finding tools (Xray, ChunkFinder, StorageESP, StashFinder, Tunnel/RTP base finders, Flight, Freecam, ESPs, DonutSMP tools). Also as a Meteor Client addon, a RusherHack plugin and a LiquidBounce script. Menu: Left Ctrl.
+- **Global Chat**: only the global chat (`,message`), also as a RusherHack plugin.
 
 ## Download
 
-Get the latest `KeYZClient<version>.jar` from the [Releases](https://github.com/mckenziii/KeYZClient/releases) page.
+Get the latest jars from the [Releases](https://github.com/mckenziii/KeYZClient/releases) page: `KeYZClient<version>.jar` for Fabric, `-forge.jar` / `-neoforge.jar` for Forge / NeoForge.
 
 ## Install
 
-1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21.11.
-2. Put [Fabric API](https://modrinth.com/mod/fabric-api) for 1.21.11 in your `mods` folder.
-3. Put `KeYZClient<version>.jar` in your `mods` folder (remove any older KeYZ Client jar first).
-4. Launch the game and press **Right Shift** to open the menu.
+1. Install [Fabric Loader](https://fabricmc.net/use/) (plus [Fabric API](https://modrinth.com/mod/fabric-api)), Forge or NeoForge for Minecraft 1.21.11.
+2. Put the KeYZ Client jar for your loader in your `mods` folder (remove any older KeYZ Client jar first). Don't add BseFndr or Global Chat next to it: KeYZ has both built in.
+3. Launch the game and press **Right Shift** to open the menu.
 
 Requires Java 21 or newer.
 
