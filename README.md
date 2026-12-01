@@ -21,7 +21,7 @@ When a new version is released, the title screen offers to open the Releases pag
 
 ## Note
 
-Many servers don't allow client mods like this one and may ban you for using them. Check a server's rules first.
+Many servers don't allow client mods like this one and may ban you for using them. Use at your own risk.
 
 ## Source code
 
