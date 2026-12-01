@@ -25,7 +25,7 @@ Many servers don't allow client mods like this one and may ban you for using the
 
 ## Source code
 
-[mckenziii/keyz-client-src]([https://github.com/mckenziii/keyz-client-src](https://github.com/mckenziii/keyz-client-src). Each release here is built from the matching `v<version>` tag there.
+[mckenziii/keyz-client-src](https://github.com/mckenziii/keyz-client-src). Each release here is built from the matching `v<version>` tag there.
 
 ## License
 
